@@ -67,6 +67,7 @@ _Request_:
 ```
 
 ## 2. Reviews
+> Add image size limit
 
 ### 2.1 Create review (admin)
 _Url_: **PUT** /user-review
@@ -82,6 +83,17 @@ _Request_:
  "author": "John Doe"
 }
 ```
+_Response_:
+```
+{
+ "reviewId": "123",
+ "reviewType": "facebook",
+ "thumbnail": "admal1231madmlasda", // binary
+ "date": "2021-0-01",
+ "url": "http://fb.com....",
+ "title" : "Amazing facilities",
+ "author": "John Doe"
+}
 
 ### 2.2 Get reviews
 _Url_: **GET** /user-reviews/reviewType=facebook
@@ -105,6 +117,7 @@ _Url_: **POST** /user-review/123
 _Request_:
 ```
 {
+ "reviewType": "facebook",
  "thumbnail": "admal1231madmlasda", // binary
  "date": "2021-0-01",
  "url": "http://fb.com....",
@@ -112,10 +125,21 @@ _Request_:
  "author": "John Doe"
 }
 ```
+_Response_:
+```
+{
+ "reviewId": "123",
+ "reviewType": "facebook",
+ "thumbnail": "admal1231madmlasda", // binary
+ "date": "2021-0-01",
+ "url": "http://fb.com....",
+ "title" : "Amazing facilities",
+ "author": "John Doe"
+}
 
 ### 2.4 Delete review
 Url: **DELETE** /user-review/123
-
+_Response_: `HTTP Status 204`
 
 ## 3. Bookings
 
