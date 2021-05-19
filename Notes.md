@@ -32,7 +32,7 @@ Url: **POST** /login
 _Request_:
 ```
 {
- "username": "ABC",
+ "username": "abc@xyz.com",
  "password": "###"
 }
 ```
@@ -43,16 +43,16 @@ _Url_: **GET** /user-profile
 _Request_:
 ```
 {
- "username": "",
- "access-token": ""
+ "username": "abc@xyz.com",
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
 ```
 _Response_:
 ```
 {
- "username": "",
- "name": "",
- "phone": ""
+ "username": "abc@xyz.com",
+ "name": "ABC XYZ",
+ "phone": "9876543210"
 }
 ```
 
