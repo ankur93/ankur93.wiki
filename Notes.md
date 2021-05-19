@@ -40,6 +40,7 @@ _Response_: `adlasndal131l3dmasdnaandadasuda1312basjdbaasda`
 
 ### 1.4 User Profile
 _Url_: **GET** /user-profile
+
 _Request_:
 ```
 {
@@ -94,6 +95,7 @@ _Response_:
  "title" : "Amazing facilities",
  "author": "John Doe"
 }
+```
 
 ### 2.2 Get reviews
 _Url_: **GET** /user-reviews/reviewType=facebook
@@ -136,19 +138,138 @@ _Response_:
  "title" : "Amazing facilities",
  "author": "John Doe"
 }
+```
 
 ### 2.4 Delete review
 Url: **DELETE** /user-review/123
+
 _Response_: `HTTP Status 204`
 
 ## 3. Bookings
 
 ### 3.1 Get available slots
+_Url_: **GET** /available-meet-slots
 
-### 3.2 Create booking
+_Response_:
+```
+[
+ {
+   "date": "2021-07-01",
+   "time": [ "0900", "1200", "1400", "1550" ]
+ },
+  {
+   "date": "2021-07-02",
+   "time": [ "0930", "1230", "1400", "1650" ]
+  }
+]
+```
 
-### 3.3 Edit booking
+### 3.2 Add Slots
+_Url_: **PUT** /meet-slot
 
-### 3.4 Get booking
+_Request_:
+```
+{
+ "date": "2021-07-31",
+ "time": [ "1200", "1400" ]
+}
+```
+_Response_:
+```
+{
+ "date": "2021-07-31",
+ "time": [ "1200", "1400" ]
+}
+```
 
-### 3.5 Delete booking
+### 3.3 Remove Slots
+_Url_: **POST** /meet-slot
+
+_Request_:
+```
+{
+ "date": "2021-07-31",
+ "time": [ "1200", "1400" ]
+}
+```
+_Response_:
+```
+{
+ "date": "",
+ "time": [ "1200", "1400" ]
+}
+```
+
+### 3.4 Create booking
+_Url_: **PUT** /booking
+
+_Request_:
+```
+{
+ "username": "abc@xyz.com",
+ "title": "Booking title",
+ "description": "Booking description",
+ "price": "20.99",
+ "time": "2021-07-30 14:30:00"
+}
+```
+_Response_:
+```
+{
+ "username": "abc@xyz.com",
+ "bookingId": "223423423",
+ "title": "Booking title",
+ "description": "Booking description",
+ "price": "20.99",
+ "time": "2021-07-30 14:30:00",
+ "createdOn": "2021-06-30 12:30:00"
+}
+```
+
+### 3.5 Get all bookings (Admin)
+_Url_: **GET** /all-booking
+
+_Response_:
+```
+[{
+ "email": "abc@xyz.com",
+ "username": "ABC XYZ",
+ "phone": "9876543210",
+ "bookingId": "223423423",
+ "title": "Booking title",
+ "description": "Booking description",
+ "price": "20.99",
+ "time": "2021-07-30 14:30:00",
+ "createdOn": "2021-06-30 12:30:00"
+}, ...]
+```
+
+### 3.6 Get booking (customer)
+
+_Url_: **GET** /booking
+_Response_:
+```
+[{
+ "bookingId": "223423423",
+ "title": "Booking title",
+ "description": "Booking description",
+ "price": "20.99",
+ "time": "2021-07-30 14:30:00",
+ "createdOn": "2021-06-30 12:30:00"
+}, ...]
+```
+
+### 3.7 Cancel booking
+> Verify user owns the booking and compare bookings details in the request to the database before cancelling.
+
+_Url_: **DLETE** /booking/{bookingId}
+
+_Request_:
+```
+[{
+ "title": "Booking title",
+ "description": "Booking description",
+ "price": "20.99",
+ "time": "2021-07-30 14:30:00"
+}, ...]
+```
