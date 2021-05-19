@@ -57,7 +57,7 @@ _Response_:
 ```
 
 ### 1.5 Reset password
-Url: **POST** /reset-password
+_Url_: **POST** /reset-password
 
 _Request_:
 ```
@@ -69,7 +69,7 @@ _Request_:
 ## 2. Reviews
 
 ### 2.1 Create review (admin)
-Url: **PUT** /user-review
+_Url_: **PUT** /user-review
 
 _Request_:
 ```
@@ -84,7 +84,7 @@ _Request_:
 ```
 
 ### 2.2 Get reviews
-Url: **GET** /user-reviews/reviewType=facebook
+_Url_: **GET** /user-reviews/reviewType=facebook
 
 _Request_:
 {
@@ -99,7 +99,7 @@ _Request_:
 ```
 
 ### 2.3 Edit review
-Url: **POST** /user-review/123
+_Url_: **POST** /user-review/123
 
 _Request_:
 ```
