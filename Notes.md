@@ -273,3 +273,15 @@ _Request_:
  "time": "2021-07-30 14:30:00"
 }, ...]
 ```
+
+## 4. Workshop
+
+### 4.1 Subscribe
+_Url_: **PUT** /subscribe/workshop-dl
+
+_Request_:
+```
+ {
+  "email": "johndoe@gmail.com"
+ }
+```
