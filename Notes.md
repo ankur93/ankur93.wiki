@@ -87,6 +87,7 @@ _Request_:
 _Url_: **GET** /user-reviews/reviewType=facebook
 
 _Request_:
+```
 {
  "reviewId": "123",
  "reviewType": "facebook",
