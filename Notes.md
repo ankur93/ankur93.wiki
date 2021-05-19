@@ -1,3 +1,5 @@
+## Account & Security
+
 ### Register
 
 _Url_: **POST** /register
@@ -12,6 +14,16 @@ _Request_:
 }
 ```
 
+### Activate account
+_Url_: **POST** /activate-account
+
+_Request_:
+```
+{
+ "username": "abc@xyz.com",
+ "token": "adasd12312" // how to create this
+}
+```
 
 ### Login
 
@@ -24,6 +36,25 @@ _Request_:
  "password": "###"
 }
 ```
+_Response_: `adlasndal131l3dmasdnaandadasuda1312basjdbaasda`
+
+### User Profile
+_Url_: **GET** /user-profile
+_Request_:
+```
+{
+ "username": "",
+ "access-token": ""
+}
+```
+_Response_:
+```
+{
+ "username": "",
+ "name": "",
+ "phone": ""
+}
+```
 
 ### Reset password
 Url: **POST** /reset-password
@@ -34,6 +65,8 @@ _Request_:
   "username": "abc@xyz.com"
 }
 ```
+
+## Reviews
 
 ### Create review (admin)
 Url: **PUT** /user-review
@@ -81,3 +114,8 @@ _Request_:
 
 ### Delete review
 Url: **DELETE** /user-review/123
+
+
+## Bookings
+
+### Create booking
