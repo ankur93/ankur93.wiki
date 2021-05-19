@@ -1,6 +1,6 @@
-## Account & Security
+## 1. Account & Security
 
-### Register
+### 1.1 Register
 
 _Url_: **POST** /register
 
@@ -14,7 +14,7 @@ _Request_:
 }
 ```
 
-### Activate account
+### 1.2 Activate account
 _Url_: **POST** /activate-account
 
 _Request_:
@@ -25,7 +25,7 @@ _Request_:
 }
 ```
 
-### Login
+### 1.3 Login
 
 Url: **POST** /login
 
@@ -38,7 +38,7 @@ _Request_:
 ```
 _Response_: `adlasndal131l3dmasdnaandadasuda1312basjdbaasda`
 
-### User Profile
+### 1.4 User Profile
 _Url_: **GET** /user-profile
 _Request_:
 ```
@@ -56,7 +56,7 @@ _Response_:
 }
 ```
 
-### Reset password
+### 1.5 Reset password
 Url: **POST** /reset-password
 
 _Request_:
@@ -66,9 +66,9 @@ _Request_:
 }
 ```
 
-## Reviews
+## 2. Reviews
 
-### Create review (admin)
+### 2.1 Create review (admin)
 Url: **PUT** /user-review
 
 _Request_:
@@ -83,7 +83,7 @@ _Request_:
 }
 ```
 
-### Get reviews
+### 2.2 Get reviews
 Url: **GET** /user-reviews/reviewType=facebook
 
 _Request_:
@@ -98,7 +98,7 @@ _Request_:
 }
 ```
 
-### Edit review
+### 2.3 Edit review
 Url: **POST** /user-review/123
 
 _Request_:
@@ -112,10 +112,18 @@ _Request_:
 }
 ```
 
-### Delete review
+### 2.4 Delete review
 Url: **DELETE** /user-review/123
 
 
-## Bookings
+## 3. Bookings
 
-### Create booking
+### 3.1 Get available slots
+
+### 3.2 Create booking
+
+### 3.3 Edit booking
+
+### 3.4 Get booking
+
+### 3.5 Delete booking
