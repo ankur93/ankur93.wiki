@@ -1,6 +1,8 @@
 ### Register
 
-**POST** /register
+_Url_: **POST** /register
+
+_Request_:
 ```
 {
  "username": "abc@xyz.com",
@@ -13,7 +15,9 @@
 
 ### Login
 
-**POST** /login
+Url: **POST** /login
+
+_Request_:
 ```
 {
  "username": "ABC",
@@ -22,7 +26,9 @@
 ```
 
 ### Reset password
-**POST** /reset-password
+Url: **POST** /reset-password
+
+_Request_:
 ```
 {
   "username": "abc@xyz.com"
@@ -30,7 +36,9 @@
 ```
 
 ### Create review (admin)
-**PUT** /user-review
+Url: **PUT** /user-review
+
+_Request_:
 ```
 {
  "reviewType": "facebook", // facebook/instagram/medium
@@ -40,6 +48,36 @@
  "title" : "Amazing facilities",
  "author": "John Doe"
 }
+```
 
 ### Get reviews
-**GET** all reviews
+Url: **GET** /user-reviews/reviewType=facebook
+
+_Request_:
+{
+ "reviewId": "123",
+ "reviewType": "facebook",
+ "thumbnail": "admal1231madmlasda", // binary
+ "date": "2021-0-01",
+ "url": "http://fb.com....",
+ "title" : "Amazing facilities",
+ "author": "John Doe"
+}
+```
+
+### Edit review
+Url: **POST** /user-review/123
+
+_Request_:
+```
+{
+ "thumbnail": "admal1231madmlasda", // binary
+ "date": "2021-0-01",
+ "url": "http://fb.com....",
+ "title" : "Amazing facilities",
+ "author": "John Doe"
+}
+```
+
+### Delete review
+Url: **DELETE** /user-review/123
