@@ -1,6 +1,14 @@
 ## 1. Account & Security
 
-### 1.1 Register
+### 1.1 Security Questions
+_Url_: **GET** /secure-question
+
+_Response_:
+```
+["Mother's maiden name", "Childhood friend"]
+```
+
+### 1.2 Register
 
 _Url_: **POST** /register
 
@@ -10,22 +18,27 @@ _Request_:
  "username": "abc@xyz.com",
  "name": "ABC xyz",
  "phone": "9876543210", // 10-digits
- "password": "#######"
+ "password": "#######",
+ "confirmPassword": "#######"
 }
 ```
 
-### 1.2 Activate account
-_Url_: **POST** /activate-account
+### 1.3 Change password
+_Url_: **POST** /change-password
 
 _Request_:
 ```
 {
  "username": "abc@xyz.com",
- "token": "adasd12312" // how to create this
+ "oldPwd": "#######",
+ "newPwd": "#######",
+ "confirmPwd": "#######"
 }
 ```
 
-### 1.3 Login
+_Response_: _200 OK_
+
+### 1.4 Login
 
 Url: **POST** /login
 
@@ -38,7 +51,7 @@ _Request_:
 ```
 _Response_: `adlasndal131l3dmasdnaandadasuda1312basjdbaasda`
 
-### 1.4 User Profile
+### 1.5 User Profile
 _Url_: **GET** /user-profile
 
 _Request_:
@@ -53,17 +66,43 @@ _Response_:
 {
  "username": "abc@xyz.com",
  "name": "ABC XYZ",
- "phone": "9876543210"
+ "phone": "9876543210",
+ "role": "ADM"
 }
 ```
 
-### 1.5 Reset password
+### 1.6 Reset password
 _Url_: **POST** /reset-password
 
 _Request_:
 ```
 {
   "username": "abc@xyz.com"
+}
+```
+
+### 1.7 Deactivate account
+
+_Url_: **POST** /deactivate
+
+_Request_:
+```
+{
+  "username": "abc@xyz.com",
+  "pwd": "#######"
+}
+```
+
+### 1.7 Delete account
+
+_Url_: **POST** /delete-account
+
+_Request_:
+```
+{
+  "username": "abc@xyz.com",
+  "pwd": "#######",
+  "secure_questions": [{"question": "answer"}, {"question": "answer"}]
 }
 ```
 
