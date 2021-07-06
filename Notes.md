@@ -186,9 +186,11 @@ _Response_:
 ### 2.4 Delete review
 Url: **DELETE** /user-review/123
 _Request_:
+```
 {
  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
+```
 
 _Response_: `HTTP Status 204`
 
@@ -198,9 +200,11 @@ _Response_: `HTTP Status 204`
 _Url_: **GET** /available-meet-slots
 
 _Request_:
+```
 {
  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
+```
 
 _Response_:
 ```
@@ -285,9 +289,11 @@ _Response_:
 _Url_: **GET** /all-booking
 
 _Request_:
+```
 {
  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
+```
 
 _Response_:
 ```
@@ -309,9 +315,11 @@ _Response_:
 _Url_: **GET** /booking
 
 _Request_:
+```
 {
  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
+```
 
 _Response_:
 ```
@@ -331,9 +339,11 @@ _Response_:
 _Url_: **DLETE** /booking/{bookingId}
 
 _Request_:
+```
 {
  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
+```
 
 _Response_:
 ```
