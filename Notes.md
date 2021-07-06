@@ -88,7 +88,8 @@ _Request_:
 ```
 {
   "username": "abc@xyz.com",
-  "pwd": "#######"
+  "pwd": "#######",
+  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
 ```
 
@@ -101,7 +102,8 @@ _Request_:
 {
   "username": "abc@xyz.com",
   "pwd": "#######",
-  "secure_questions": [{"question": "answer"}, {"question": "answer"}]
+  "secure_questions": [{"question": "answer"}, {"question": "answer"}],
+  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
 ```
 
