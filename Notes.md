@@ -31,8 +31,7 @@ _Request_:
 {
  "username": "abc@xyz.com",
  "oldPwd": "#######",
- "newPwd": "#######",
- "confirmPwd": "#######"
+ "newPwd": "#######"
 }
 ```
 
