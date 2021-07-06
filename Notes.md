@@ -19,7 +19,7 @@ _Request_:
  "name": "ABC xyz",
  "phone": "9876543210", // 10-digits
  "password": "#######",
- "confirmPassword": "#######"
+ "secure_questions": [{"question": "answer"}, {"question": "answer"}]
 }
 ```
 
@@ -93,7 +93,7 @@ _Request_:
 }
 ```
 
-### 1.7 Delete account
+### 1.8 Delete account
 
 _Url_: **POST** /delete-account
 
