@@ -121,7 +121,8 @@ _Request_:
  "date": "2021-0-01",
  "url": "http://fb.com....",
  "title" : "Amazing facilities",
- "author": "John Doe"
+ "author": "John Doe",
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
 ```
 _Response_:
@@ -149,7 +150,8 @@ _Request_:
  "date": "2021-0-01",
  "url": "http://fb.com....",
  "title" : "Amazing facilities",
- "author": "John Doe"
+ "author": "John Doe",
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
 ```
 
@@ -164,7 +166,8 @@ _Request_:
  "date": "2021-0-01",
  "url": "http://fb.com....",
  "title" : "Amazing facilities",
- "author": "John Doe"
+ "author": "John Doe",
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
 ```
 _Response_:
@@ -182,6 +185,10 @@ _Response_:
 
 ### 2.4 Delete review
 Url: **DELETE** /user-review/123
+_Request_:
+{
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
+}
 
 _Response_: `HTTP Status 204`
 
@@ -189,6 +196,11 @@ _Response_: `HTTP Status 204`
 
 ### 3.1 Get available slots
 _Url_: **GET** /available-meet-slots
+
+_Request_:
+{
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
+}
 
 _Response_:
 ```
@@ -211,7 +223,8 @@ _Request_:
 ```
 {
  "date": "2021-07-31",
- "time": [ "1200", "1400" ]
+ "time": [ "1200", "1400" ],
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
 ```
 _Response_:
@@ -229,7 +242,8 @@ _Request_:
 ```
 {
  "date": "2021-07-31",
- "time": [ "1200", "1400" ]
+ "time": [ "1200", "1400" ],
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
 ```
 _Response_:
@@ -250,7 +264,8 @@ _Request_:
  "title": "Booking title",
  "description": "Booking description",
  "price": "20.99",
- "time": "2021-07-30 14:30:00"
+ "time": "2021-07-30 14:30:00",
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
 }
 ```
 _Response_:
@@ -268,6 +283,11 @@ _Response_:
 
 ### 3.5 Get all bookings (Admin)
 _Url_: **GET** /all-booking
+
+_Request_:
+{
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
+}
 
 _Response_:
 ```
@@ -287,6 +307,12 @@ _Response_:
 ### 3.6 Get booking (customer)
 
 _Url_: **GET** /booking
+
+_Request_:
+{
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
+}
+
 _Response_:
 ```
 [{
@@ -305,6 +331,11 @@ _Response_:
 _Url_: **DLETE** /booking/{bookingId}
 
 _Request_:
+{
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
+}
+
+_Response_:
 ```
 [{
  "title": "Booking title",
@@ -322,6 +353,7 @@ _Url_: **PUT** /subscribe/workshop-dl
 _Request_:
 ```
  {
-  "email": "johndoe@gmail.com"
+  "email": "johndoe@gmail.com",
+  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
  }
 ```
