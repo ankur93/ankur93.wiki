@@ -185,6 +185,7 @@ _Response_:
 
 ### 2.4 Delete review
 Url: **DELETE** /user-review/123
+
 _Request_:
 ```
 {
