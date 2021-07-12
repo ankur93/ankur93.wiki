@@ -377,7 +377,7 @@ _Request_:
  }
 ```
 
-### 4.2 Get Subscriptions
+### 4.2 Get Subscriptions (admin)
 _Url_: **GET** /subscription
 
 _Request_:
@@ -395,7 +395,7 @@ _Response_:
  }]
 ```
 
-### 4.2 Unsubscribe
+### 4.2 Unsubscribe (admin)
 _Url_: **POST** /unsubscribe
 
 _Request_:
