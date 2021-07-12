@@ -149,8 +149,7 @@ _Request_:
  "date": "2021-0-01",
  "url": "http://fb.com....",
  "title" : "Amazing facilities",
- "author": "John Doe",
- "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
+ "author": "John Doe"
 }
 ```
 
