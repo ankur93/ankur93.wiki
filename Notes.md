@@ -337,10 +337,21 @@ _Response_:
 
 _Url_: **DLETE** /booking/{bookingId}
 
-_Request_:
+_Request_(Admin):
 ```
 {
  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
+}
+```
+
+_Request_(Customer):
+```
+{
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda",
+ "title": "Booking title",
+ "description": "Booking description",
+ "price": "20.99",
+ "time": "2021-07-30 14:30:00"
 }
 ```
 
