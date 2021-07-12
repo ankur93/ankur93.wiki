@@ -153,7 +153,7 @@ _Request_:
 }
 ```
 
-### 2.3 Edit review
+### 2.3 Edit review(admin)
 _Url_: **POST** /user-review/123
 
 _Request_:
@@ -181,7 +181,7 @@ _Response_:
 }
 ```
 
-### 2.4 Delete review
+### 2.4 Delete review(admin)
 Url: **DELETE** /user-review/123
 
 _Request_:
@@ -219,7 +219,7 @@ _Response_:
 ]
 ```
 
-### 3.2 Add Slots
+### 3.2 Add Slots(admin)
 _Url_: **PUT** /meet-slot
 
 _Request_:
@@ -238,7 +238,7 @@ _Response_:
 }
 ```
 
-### 3.3 Remove Slots
+### 3.3 Remove Slots(admin)
 _Url_: **POST** /meet-slot
 
 _Request_:
