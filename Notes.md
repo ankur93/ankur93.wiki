@@ -373,7 +373,28 @@ _Url_: **PUT** /subscribe/workshop-dl
 _Request_:
 ```
  {
+  "email": "johndoe@gmail.com"
+ }
+```
+
+### 4.2 Get Subscriptions
+_Url_: **GET** /subscription
+
+_Response_:
+```
+ [{
   "email": "johndoe@gmail.com",
-  "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
+  "subscribed": true
+ }]
+```
+
+### 4.2 Unsubscribe
+_Url_: **POST** /unsubscribe
+
+_Request_:
+```
+ {
+  "email": "johndoe@gmail.com",
+  "access-token": "asdasdasasdasdasdasdadasda"
  }
 ```
