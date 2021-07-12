@@ -380,6 +380,13 @@ _Request_:
 ### 4.2 Get Subscriptions
 _Url_: **GET** /subscription
 
+_Request_:
+```
+{
+ "access-token": "adlasndal131l3dmasdnaandadasuda1312basjdbaasda"
+}
+```
+
 _Response_:
 ```
  [{
