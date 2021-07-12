@@ -18,7 +18,6 @@ _Request_:
  "username": "abc@xyz.com",
  "name": "ABC xyz",
  "phone": "9876543210", // 10-digits
- "password": "#######",
  "secure_questions": [{"question": "answer"}, {"question": "answer"}]
 }
 ```
